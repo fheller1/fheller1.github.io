@@ -68,7 +68,9 @@
       {% if entry.html -%}
         <a href="{{ entry.html }}" class="btn">Project page</a>
       {%- endif %}
-      {% if entry.url -%}
+      {% if entry.arxiv -%}
+        <a href="https://arxiv.org/abs/{{ entry.arxiv }}" class="btn">arXiv</a>
+      {%- elsif entry.url -%}
         <a href="{{ entry.url }}" class="btn">Paper</a>
       {%- endif %}
       {% if entry.abs %}
