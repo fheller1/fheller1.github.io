@@ -53,8 +53,17 @@
     {% if entry.supervisors %}
       <div class="thesis-supervisors">Supervisors: {{ entry.supervisors | escape }}.</div>
     {% endif %}
+    {% if entry.advisor %}
+      <div class="thesis-advisor">Advisor: {{ entry.advisor | escape }}.</div>
+    {% endif %}
     {% if entry.examiner %}
       <div class="thesis-examiner">Examiner: {{ entry.examiner | escape }}.</div>
+    {% endif %}
+    {% if entry.research_host %}
+      <div class="thesis-research-host">Research conducted during a visit to the {{ entry.research_host | escape }}.</div>
+    {% endif %}
+    {% if entry.defense_status %}
+      <div class="thesis-defense-status">{{ entry.defense_status | escape }}</div>
     {% endif %}
     <div class="links">
       {% if entry.pdf %}

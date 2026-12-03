@@ -58,6 +58,7 @@ exclude:
   - FAQ.md
   - Gemfile
   - Gemfile.lock
+  - Heller_Frederik_Masters_Thesis.pdf
   - INSTALL.md
   - LICENSE
   - lighthouse_results

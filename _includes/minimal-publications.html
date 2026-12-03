@@ -1,1 +1,7 @@
-<div class="publications">{% bibliography %}</div>
+<div class="publications">
+  {% bibliography --query !@mastersthesis %}
+  <div class="theses">
+    <h2 class="bibliography">Theses</h2>
+    {% bibliography --query @mastersthesis --group_by none %}
+  </div>
+</div>
