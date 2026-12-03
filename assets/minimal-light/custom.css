@@ -100,7 +100,7 @@ header .email {
   height: auto;
   border-radius: 8px;
 }
-#heller2024learning .publication-image img {
+.theses .publication-image img {
   height: 110px;
   object-fit: contain;
 }
